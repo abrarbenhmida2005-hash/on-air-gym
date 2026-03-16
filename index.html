@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>On Air Gym</title>
+
+        <link rel="stylesheet" href="style.css" />
+
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        />
+      </head>
+
+      <body>
+        <header>
+          <div class="logo">
+            <img src="logo.jpg" alt="On Air Gym" />
+          </div>
+
+          <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#trainers">Coaches</a>
+            <a href="#membership">Membership</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </header>
+
+        <section class="hero" id="home">
+          <h1>ON AIR GYM</h1>
+
+          <p>Train Hard • Stay Strong • Never Quit</p>
+
+          <button onclick="join()">Join Now</button>
+        </section>
+
+        <section class="gallery" id="gallery">
+          <h2>Our Gym</h2>
+
+          <div class="images">
+            <img src="gym1.jpg" alt="Gym Equipment" />
+            <img src="gym2.jpg" alt="Gym Equipment" />
+          </div>
+        </section>
+
+        <section class="trainers" id="trainers">
+          <h2>Our Coaches</h2>
+
+          <div class="cards">
+            <div class="card">
+              <h3>Maissa Nafkha</h3>
+              <p>Fitness Coach</p>
+            </div>
+
+            <div class="card">
+              <h3>Lasaad Jridi</h3>
+              <p>Strength Trainer</p>
+            </div>
+
+            <div class="card">
+              <h3>Nourhen Razzegui</h3>
+              <p>Cardio Coach</p>
+            </div>
+
+            <div class="card">
+              <h3>Hathemi Othman</h3>
+              <p>Bodybuilding Coach</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="membership" id="membership">
+          <h2>Join On Air Gym</h2>
+
+          <p>Enter your information to subscribe</p>
+
+          <form action="register.php" method="POST">
+            <div class="input-box">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" name="name" placeholder="Full Name" required />
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-cake-candles"></i>
+              <input type="number" name="age" placeholder="Age" required />
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-phone"></i>
+              <input
+                type="text"
+                name="phone"
+                placeholder="Phone Number"
+                required
+              />
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-envelope"></i>
+              <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                required
+              />
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-dumbbell"></i>
+
+              <select name="goal">
+                <option value="">Training Goal</option>
+                <option>Lose Weight</option>
+                <option>Build Muscle</option>
+                <option>Fitness</option>
+              </select>
+            </div>
+
+            <div class="input-box">
+              <i class="fa-solid fa-venus-mars"></i>
+
+              <select name="gender">
+                <option value="">Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+              </select>
+            </div>
+
+            <button type="submit" class="subscribe-btn">
+              <i class="fa-solid fa-fire"></i> Join The Gym
+            </button>
+          </form>
+        </section>
+
+        <section class="contact" id="contact">
+          <h2>Contact Us</h2>
+
+          <p><i class="fa-solid fa-phone"></i> 26 232 240</p>
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+
+            Route Ben Garden KLM 1 Medenine, Tunisia
+          </p>
+        </section>
+
+        <footer>
+          <p>© 2026 On Air Gym. All Rights Reserved.</p>
+        </footer>
+
+        <script src="script.js"></script>
+      </body>
+    </html>
+    ```
+  </head>
+</html>
